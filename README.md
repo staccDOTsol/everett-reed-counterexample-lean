@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # everett-reed-counterexample-lean
 
 Standalone, zero-import Lean `4.37.1` formalization of the `8n`-vertex graph family `G_n` (`n >= 3`) and exact `24`-vertex `G_3` nonedge odd-path certificate from `arXiv:2612.39609` (Hidefumi Ohsugi and Akiyoshi Tsuchiya, *"Minimal counterexamples to the Everett-Reed and Hougardy conjectures"*, December 23, 2026).
